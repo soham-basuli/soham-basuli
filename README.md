@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Soham Basuli 👋
 
-<!--
-**soham-basuli/soham-basuli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring full stack developer, currently building my skills in web development.
 
-Here are some ideas to get you started:
+## Skills
+- **Language:** Java,c,python
+- **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+Learning to build full stack web applications.
+
+## Work
+- [Java Labs](https://github.com/soham-basuli/JAVA-LABS): Java coursework programs
